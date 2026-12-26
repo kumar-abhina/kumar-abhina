@@ -12,8 +12,8 @@
 
 ## 🌐 Find Me At
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhinav-kumar2000/)[[YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)]()  
-[![Medium](https://img.shields.io/badge/Medium-%23000000.svg?logo=Medium&logoColor=white)]([https://medium.com/@RobuRishabh](https://medium.com/@abhinav6698))[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Profile-blue?style=for-the-badge)](https://scholar.google.com/citations?hl=en&user=hp-KCkIAAAAJ)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhinav-kumar2000/)  
+[![Medium](https://img.shields.io/badge/Medium-%23000000.svg?logo=Medium&logoColor=white)](https://medium.com/@abhinav6698) [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Profile-blue?style=for-the-badge)](https://scholar.google.com/citations?hl=en&user=hp-KCkIAAAAJ)
 
 ---
 
@@ -25,15 +25,9 @@
 
 ## 📊 GitHub Stats
 
-![](https://github-readme-stats.vercel.app/api?username=kumar-abhina&theme=dark&hide_border=false&include_all_commits=false&count_private=false)  
 ![](https://github-readme-streak-stats.herokuapp.com/?user=kumar-abhina&theme=dark&hide_border=false)  
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=kumar-abhina&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 
 ---
 
-## 🏆 GitHub Trophies
 
-![](https://github-profile-trophy.vercel.app/?username=roburishabh&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
----
